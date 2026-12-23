@@ -1,0 +1,11 @@
+machine_id,machine_name,machine_type,production_line,test_stage,installation_date,last_calibration_date,machine_status
+M001,Aligner 01,Optical Aligner,Line A,Alignment,2022-01-15,2026-05-10,Operational
+M002,Aligner 02,Optical Aligner,Line B,Alignment,2023-03-10,2026-05-15,Operational
+M003,Aligner 03,Optical Aligner,Line C,Alignment,2024-06-20,2026-05-20,Operational
+M004,Assembly Station 01,Assembly Equipment,Line A,Assembly,2022-05-12,2026-05-12,Operational
+M005,Assembly Station 02,Assembly Equipment,Line B,Assembly,2023-08-15,2026-05-18,Operational
+M006,Assembly Station 03,Assembly Equipment,Line C,Assembly,2024-09-01,2026-05-22,Operational
+M007,Test Station 01,Performance Tester,Line A,Final Test,2022-07-10,2026-05-08,Operational
+M008,Test Station 02,Performance Tester,Line B,Final Test,2023-11-20,2026-05-14,Operational
+M009,Test Station 03,Performance Tester,Line C,Final Test,2024-10-05,2026-05-19,Operational
+M010,Test Station 04,Performance Tester,Line C,Final Test,2025-12-01,2026-05-25,Operational

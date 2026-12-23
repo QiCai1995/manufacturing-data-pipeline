@@ -1,0 +1,6 @@
+product_id,product_name,product_family,data_rate_gbps,wavelength_nm,channel_count,form_factor,revision,release_date,lifecycle_status
+P001,100G Optical Module,Legacy,100,1310,4,QSFP28,C,2021-03-15,Phase Out
+P002,200G Optical Module,Legacy,200,1310,4,QSFP56,B,2022-06-01,Active
+P003,400G Optical Module,High Speed,400,1310,4,QSFP-DD,B,2023-09-12,Active
+P004,800G Optical Module,High Speed,800,1310,8,OSFP,A,2025-02-10,Active
+P005,1.6T Optical Module,Next Generation,1600,1310,8,OSFP,A,2025-12-01,Pilot

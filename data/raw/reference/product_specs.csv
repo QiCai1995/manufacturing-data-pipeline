@@ -1,0 +1,26 @@
+spec_id,product_id,measurement_type,unit,target_value,lsl,usl,test_stage
+S001,P001,Optical Power,dBm,3.5,2.5,4.5,Final Test
+S002,P001,Insertion Loss,dB,1.0,0.0,2.0,Assembly
+S003,P001,Extinction Ratio,dB,6.0,4.0,8.0,Final Test
+S004,P001,Operating Current,mA,100.0,80.0,120.0,Final Test
+S005,P001,Alignment Offset,um,0.0,-2.0,2.0,Alignment
+S006,P002,Optical Power,dBm,3.0,2.0,4.0,Final Test
+S007,P002,Insertion Loss,dB,1.2,0.0,2.5,Assembly
+S008,P002,Extinction Ratio,dB,6.5,4.5,8.5,Final Test
+S009,P002,Operating Current,mA,150.0,120.0,180.0,Final Test
+S010,P002,Alignment Offset,um,0.0,-1.8,1.8,Alignment
+S011,P003,Optical Power,dBm,4.0,3.0,5.0,Final Test
+S012,P003,Insertion Loss,dB,1.5,0.0,3.0,Assembly
+S013,P003,Extinction Ratio,dB,7.0,5.0,9.0,Final Test
+S014,P003,Operating Current,mA,200.0,160.0,240.0,Final Test
+S015,P003,Alignment Offset,um,0.0,-1.5,1.5,Alignment
+S016,P004,Optical Power,dBm,2.5,1.5,3.5,Final Test
+S017,P004,Insertion Loss,dB,1.5,0.0,3.0,Assembly
+S018,P004,Extinction Ratio,dB,7.5,5.5,9.5,Final Test
+S019,P004,Operating Current,mA,300.0,240.0,360.0,Final Test
+S020,P004,Alignment Offset,um,0.0,-1.2,1.2,Alignment
+S021,P005,Optical Power,dBm,5.0,4.0,6.0,Final Test
+S022,P005,Insertion Loss,dB,1.8,0.0,3.5,Assembly
+S023,P005,Extinction Ratio,dB,8.0,6.0,10.0,Final Test
+S024,P005,Operating Current,mA,400.0,320.0,480.0,Final Test
+S025,P005,Alignment Offset,um,0.0,-1.0,1.0,Alignment

@@ -1,0 +1,21 @@
+operator_id,shift,production_line,experience_years,skill_level,hire_date,operator_status
+OP001,Morning,Line A,1,Junior,2025-06-01,Active
+OP002,Afternoon,Line A,8,Senior,2018-06-03,Active
+OP003,Night,Line A,7,Senior,2019-06-03,Active
+OP004,Morning,Line B,5,Intermediate,2021-06-02,Active
+OP005,Afternoon,Line B,5,Intermediate,2021-06-02,Active
+OP006,Night,Line B,9,Senior,2017-06-03,Active
+OP007,Morning,Line C,1,Junior,2025-06-01,Active
+OP008,Afternoon,Line C,7,Senior,2019-06-03,Active
+OP009,Night,Line C,3,Intermediate,2023-06-02,Active
+OP010,Morning,Line A,1,Junior,2025-06-01,Active
+OP011,Afternoon,Line A,6,Senior,2020-06-02,Active
+OP012,Night,Line A,10,Senior,2016-06-03,Active
+OP013,Morning,Line B,8,Senior,2018-06-03,Active
+OP014,Afternoon,Line B,8,Senior,2018-06-03,Active
+OP015,Night,Line B,8,Senior,2018-06-03,Active
+OP016,Morning,Line C,8,Senior,2018-06-03,Active
+OP017,Afternoon,Line C,6,Senior,2020-06-02,Active
+OP018,Night,Line C,2,Junior,2024-06-01,Active
+OP019,Morning,Line A,9,Senior,2017-06-03,Active
+OP020,Afternoon,Line A,5,Intermediate,2021-06-02,Active
